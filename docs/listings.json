@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T08:29:18.875Z",
+  "updatedAt": "2026-12-04T09:29:34.456Z",
   "lastRunOk": true,
   "count": 152,
-  "newCount": 79,
+  "newCount": 0,
   "searchUrl": "https://www.yad2.co.il/realestate/rent/tel-aviv-area?minPrice=6500&maxPrice=8000&minRooms=4&maxRooms=4&parking=1&elevator=1&shelter=1",
   "criteria": {
     "area": "תל אביב והסביבה (region 3)",
@@ -46,7 +46,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/9u3m6115",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "r29zad3w",
@@ -78,7 +78,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/r29zad3w",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7c8ji58v",
@@ -108,7 +108,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/7c8ji58v",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d9u2nmyp",
@@ -143,7 +143,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/d9u2nmyp",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "imgeuc5a",
@@ -174,7 +174,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/imgeuc5a",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hpzr29t4",
@@ -206,7 +206,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/hpzr29t4",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "wraahrfq",
@@ -239,7 +239,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/wraahrfq",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4muqs1cv",
@@ -269,7 +269,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/4muqs1cv",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "48td6j7z",
@@ -302,7 +302,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/48td6j7z",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "qn0nodhm",
@@ -334,7 +334,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/qn0nodhm",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "w5qh0873",
@@ -366,7 +366,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/w5qh0873",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "t71eqjvr",
@@ -394,7 +394,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/t71eqjvr",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "jry9mnzk",
@@ -424,72 +424,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/jry9mnzk",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "8p09qfdi",
-      "token": "8p09qfdi",
-      "price": 7000,
-      "rooms": 4,
-      "sqm": 120,
-      "floor": 5,
-      "city": "בת ים",
-      "neighborhood": "דרום מזרח",
-      "street": "השבטים",
-      "address": "השבטים 12, דרום מזרח, בת ים",
-      "lat": 32.004016,
-      "lon": 34.749187,
-      "image": "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010362_20261126135235.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010362_20261126135235.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010370_20261126135235.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010642_20261126135236.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010704_20261126135236.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010285_20261126135238.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010427_20261126135237.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010108_20261126135234.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010333_20261126135235.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010857_20261126135237.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010368_20261126135237.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010008_20261126135240.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/8p09qfdi",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "vormvtdh",
-      "token": "vormvtdh",
-      "price": 7000,
-      "rooms": 4,
-      "sqm": 90,
-      "floor": 5,
-      "city": "בת ים",
-      "neighborhood": "רמת הנשיא",
-      "street": "השומרון",
-      "address": "השומרון 10, רמת הנשיא, בת ים",
-      "lat": 32.012321,
-      "lon": 34.761412,
-      "image": "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010599_20261122134650.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010599_20261122134650.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010068_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010817_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010085_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010166_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010954_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010231_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010579_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010718_20261122134651.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010608_20261122134651.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/vormvtdh",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "pjhxjsyj",
@@ -512,7 +447,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/pjhxjsyj",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3yo1xy8y",
@@ -545,7 +480,102 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/3yo1xy8y",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "vormvtdh",
+      "token": "vormvtdh",
+      "price": 7000,
+      "rooms": 4,
+      "sqm": 90,
+      "floor": 5,
+      "city": "בת ים",
+      "neighborhood": "רמת הנשיא",
+      "street": "השומרון",
+      "address": "השומרון 10, רמת הנשיא, בת ים",
+      "lat": 32.012321,
+      "lon": 34.761412,
+      "image": "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010599_20261122134650.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010599_20261122134650.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010068_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010817_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010085_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010166_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010954_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010231_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010579_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010718_20261122134651.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010608_20261122134651.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/vormvtdh",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "8e7tsqn3",
+      "token": "8e7tsqn3",
+      "price": 7000,
+      "rooms": 4,
+      "sqm": 127,
+      "floor": 8,
+      "city": "בת ים",
+      "neighborhood": "רמת יוסף",
+      "street": "כצנלסון",
+      "address": "כצנלסון, רמת יוסף, בת ים",
+      "lat": 32.0208227948718,
+      "lon": 34.7544927435898,
+      "image": "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_1pa_010112_20261203204803.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_1pa_010112_20261203204803.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_7pa_010041_20261203204816.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_2pa_010526_20261203204806.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_5pa_010265_20261203204813.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_4pa_010668_20261203204811.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_3pa_010497_20261203204809.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_5pa_010640_20261203204814.jpeg",
+        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_8pa_010494_20261203204818.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/8e7tsqn3",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "8p09qfdi",
+      "token": "8p09qfdi",
+      "price": 7000,
+      "rooms": 4,
+      "sqm": 120,
+      "floor": 5,
+      "city": "בת ים",
+      "neighborhood": "דרום מזרח",
+      "street": "השבטים",
+      "address": "השבטים 12, דרום מזרח, בת ים",
+      "lat": 32.004016,
+      "lon": 34.749187,
+      "image": "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010362_20261126135235.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010362_20261126135235.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010370_20261126135235.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010642_20261126135236.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010704_20261126135236.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010285_20261126135238.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010427_20261126135237.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010108_20261126135234.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010333_20261126135235.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010857_20261126135237.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010368_20261126135237.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_9pa_010008_20261126135240.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/8p09qfdi",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "uov9hahn",
@@ -582,37 +612,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/uov9hahn",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "8e7tsqn3",
-      "token": "8e7tsqn3",
-      "price": 7000,
-      "rooms": 4,
-      "sqm": 127,
-      "floor": 8,
-      "city": "בת ים",
-      "neighborhood": "רמת יוסף",
-      "street": "כצנלסון",
-      "address": "כצנלסון, רמת יוסף, בת ים",
-      "lat": 32.0208227948718,
-      "lon": 34.7544927435898,
-      "image": "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_1pa_010112_20261203204803.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_1pa_010112_20261203204803.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_7pa_010041_20261203204816.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_2pa_010526_20261203204806.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_5pa_010265_20261203204813.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_4pa_010668_20261203204811.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_3pa_010497_20261203204809.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_5pa_010640_20261203204814.jpeg",
-        "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_8pa_010494_20261203204818.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/8e7tsqn3",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ngrhdm29",
@@ -647,7 +647,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/ngrhdm29",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f8hdngci",
@@ -679,36 +679,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/f8hdngci",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "cnybpm1a",
-      "token": "cnybpm1a",
-      "price": 7200,
-      "rooms": 4,
-      "sqm": 85,
-      "floor": 1,
-      "city": "רמת גן",
-      "neighborhood": "מרום נווה, רמת יצחק",
-      "street": "השושן",
-      "address": "השושן, מרום נווה, רמת יצחק, רמת גן",
-      "lat": 32.0715840833333,
-      "lon": 34.8262735833333,
-      "image": "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010872_20261201174038.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010872_20261201174038.jpeg",
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010551_20261201174039.jpeg",
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_2pa_010235_20261201174039.jpeg",
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_3pa_010662_20261201174040.jpeg",
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_4pa_010222_20261201174040.jpeg",
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_6pa_010531_20261201174042.jpeg",
-        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_7pa_010313_20261201174050.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/cnybpm1a",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c0mxrxs4",
@@ -737,7 +708,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/c0mxrxs4",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "boi0nnav",
@@ -757,7 +728,36 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/boi0nnav",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "cnybpm1a",
+      "token": "cnybpm1a",
+      "price": 7200,
+      "rooms": 4,
+      "sqm": 85,
+      "floor": 1,
+      "city": "רמת גן",
+      "neighborhood": "מרום נווה, רמת יצחק",
+      "street": "השושן",
+      "address": "השושן, מרום נווה, רמת יצחק, רמת גן",
+      "lat": 32.0715840833333,
+      "lon": 34.8262735833333,
+      "image": "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010872_20261201174038.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010872_20261201174038.jpeg",
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010551_20261201174039.jpeg",
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_2pa_010235_20261201174039.jpeg",
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_3pa_010662_20261201174040.jpeg",
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_4pa_010222_20261201174040.jpeg",
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_6pa_010531_20261201174042.jpeg",
+        "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_7pa_010313_20261201174050.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/cnybpm1a",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "g6ipzpnz",
@@ -784,7 +784,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/g6ipzpnz",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "k7undz8b",
@@ -808,7 +808,62 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/k7undz8b",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "zwsckc3z",
+      "token": "zwsckc3z",
+      "price": 7300,
+      "rooms": 4,
+      "sqm": 100,
+      "floor": 1,
+      "city": "חולון",
+      "neighborhood": "רסקו א'",
+      "street": "מרקובצקי",
+      "address": "מרקובצקי, רסקו א', חולון",
+      "lat": 32.0214942,
+      "lon": 34.7833665333333,
+      "image": "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010652_20261115121224.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010652_20261115121224.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010916_20261115121225.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_2pa_010640_20261115121225.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_3pa_010184_20261115121226.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_5pa_010695_20261115121227.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_6pa_010268_20261115121228.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_6pa_010553_20261115121228.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/zwsckc3z",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "qkdpsqqx",
+      "token": "qkdpsqqx",
+      "price": 7300,
+      "rooms": 4,
+      "sqm": 110,
+      "floor": 3,
+      "city": "בת ים",
+      "neighborhood": "דרום חדש, פארק הים",
+      "street": "יהורם גאון",
+      "address": "יהורם גאון 7, דרום חדש, פארק הים, בת ים",
+      "lat": 32.003466,
+      "lon": 34.740006,
+      "image": "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_1pa_010159_20261119131924.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_1pa_010159_20261119131924.jpeg",
+        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_2pa_010068_20261119132859.jpeg",
+        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_3pa_010678_20261119133139.jpeg",
+        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_4pa_010088_20261119133155.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/qkdpsqqx",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "t3dtaf7d",
@@ -845,7 +900,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/t3dtaf7d",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ah1j11sn",
@@ -871,62 +926,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/ah1j11sn",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "zwsckc3z",
-      "token": "zwsckc3z",
-      "price": 7300,
-      "rooms": 4,
-      "sqm": 100,
-      "floor": 1,
-      "city": "חולון",
-      "neighborhood": "רסקו א'",
-      "street": "מרקובצקי",
-      "address": "מרקובצקי, רסקו א', חולון",
-      "lat": 32.0214942,
-      "lon": 34.7833665333333,
-      "image": "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010652_20261115121224.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010652_20261115121224.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010916_20261115121225.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_2pa_010640_20261115121225.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_3pa_010184_20261115121226.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_5pa_010695_20261115121227.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_6pa_010268_20261115121228.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_6pa_010553_20261115121228.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/zwsckc3z",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "qkdpsqqx",
-      "token": "qkdpsqqx",
-      "price": 7300,
-      "rooms": 4,
-      "sqm": 110,
-      "floor": 3,
-      "city": "בת ים",
-      "neighborhood": "דרום חדש, פארק הים",
-      "street": "יהורם גאון",
-      "address": "יהורם גאון 7, דרום חדש, פארק הים, בת ים",
-      "lat": 32.003466,
-      "lon": 34.740006,
-      "image": "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_1pa_010159_20261119131924.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_1pa_010159_20261119131924.jpeg",
-        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_2pa_010068_20261119132859.jpeg",
-        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_3pa_010678_20261119133139.jpeg",
-        "https://img.yad2.co.il/Pic/202611/19/2_6/o/y2_4pa_010088_20261119133155.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/qkdpsqqx",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1ksn8i4x",
@@ -957,7 +957,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/1ksn8i4x",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "u8jlta5g",
@@ -988,43 +988,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/u8jlta5g",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "h3ci8gh0",
-      "token": "h3ci8gh0",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 102,
-      "floor": 2,
-      "city": "בת ים",
-      "neighborhood": "רוטשילד עצמאות",
-      "street": "קדושי קהיר",
-      "address": "קדושי קהיר 7, רוטשילד עצמאות, בת ים",
-      "lat": 32.024409,
-      "lon": 34.746651,
-      "image": "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010545_20261123161933.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010545_20261123161933.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010150_20261123161935.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_2pa_010020_20261123161900.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_4pa_010390_20261123161905.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_9pa_010891_20261123161910.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_11pa_010969_20261123161913.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_12pa_010342_20261123161915.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_15pa_010743_20261123161921.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010435_20261123161931.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010625_20261123161927.jpeg"
-      ],
-      "tags": [
-        "חדש מקבלן",
-        "חניה",
-        "ממ\"ד"
-      ],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/h3ci8gh0",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hm9dmmfp",
@@ -1064,250 +1028,43 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/hm9dmmfp",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "lxwuyy1r",
-      "token": "lxwuyy1r",
+      "id": "h3ci8gh0",
+      "token": "h3ci8gh0",
       "price": 7500,
       "rooms": 4,
-      "sqm": 119,
-      "floor": 10,
+      "sqm": 102,
+      "floor": 2,
       "city": "בת ים",
-      "neighborhood": "רמת יוסף",
-      "street": "יוספטל",
-      "address": "יוספטל 101, רמת יוסף, בת ים",
-      "lat": 32.016025,
-      "lon": 34.755936,
-      "image": "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010897_20261122142506.jpeg",
+      "neighborhood": "רוטשילד עצמאות",
+      "street": "קדושי קהיר",
+      "address": "קדושי קהיר 7, רוטשילד עצמאות, בת ים",
+      "lat": 32.024409,
+      "lon": 34.746651,
+      "image": "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010545_20261123161933.jpeg",
       "images": [
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010897_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010503_20261122142504.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010225_20261122142505.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010047_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010890_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010376_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010889_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010673_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010985_20261122142506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010396_20261122142507.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/lxwuyy1r",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "gcfplflo",
-      "token": "gcfplflo",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 118,
-      "floor": 1,
-      "city": "בת ים",
-      "neighborhood": "דרום חדש, פארק הים",
-      "street": "דרך מנחם בגין",
-      "address": "דרך מנחם בגין 1, דרום חדש, פארק הים, בת ים",
-      "lat": 32.000788,
-      "lon": 34.745536,
-      "image": "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010062_20261129000827.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010062_20261129000827.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_8pa_010050_20261129001048.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010474_20261129000808.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010376_20261129000902.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010732_20261129000913.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010656_20261129000922.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010314_20261129000941.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010600_20261129000954.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_8pa_010541_20261129001040.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/gcfplflo",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "iza9zhjx",
-      "token": "iza9zhjx",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 113,
-      "floor": 15,
-      "city": "בת ים",
-      "neighborhood": "דרום מזרח",
-      "street": "השבטים",
-      "address": "השבטים 16, דרום מזרח, בת ים",
-      "lat": 32.003863,
-      "lon": 34.749725,
-      "image": "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010015_20261129084000.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010015_20261129084000.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010920_20261129083744.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010387_20261129083701.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010719_20261129083501.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010213_20261129084141.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010566_20261129083518.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010700_20261129083545.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010869_20261129083607.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010644_20261129083625.jpeg",
-        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010111_20261129083634.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/iza9zhjx",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "bzn7svp7",
-      "token": "bzn7svp7",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 120,
-      "floor": 5,
-      "city": "בת ים",
-      "neighborhood": "רמת יוסף",
-      "street": "כצנלסון",
-      "address": "כצנלסון 35, רמת יוסף, בת ים",
-      "lat": 32.021305,
-      "lon": 34.75477,
-      "image": "https://img.yad2.co.il/Pic/202611/28/2_2/o/y2_1_04461_20261128091657.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/28/2_2/o/y2_1_04461_20261128091657.jpeg",
-        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010776_20261127100747.jpeg",
-        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010713_20261127100745.jpeg",
-        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010641_20261127100745.jpeg",
-        "https://img.yad2.co.il/Pic/202611/28/2_2/o/y2_5_04561_20261128091703.jpeg",
-        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010565_20261127100747.jpeg",
-        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010347_20261127100749.jpeg",
-        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010813_20261127100748.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/bzn7svp7",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "rk5efjcd",
-      "token": "rk5efjcd",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 109,
-      "floor": 22,
-      "city": "בת ים",
-      "neighborhood": "רמת יוסף",
-      "street": "יוספטל",
-      "address": "יוספטל 103, רמת יוסף, בת ים",
-      "lat": 32.016163,
-      "lon": 34.756682,
-      "image": "https://img.yad2.co.il/Pic/202611/19/2_2/o/y2_1pa_010517_20261119163357.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/19/2_2/o/y2_1pa_010517_20261119163357.jpeg"
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010545_20261123161933.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010150_20261123161935.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_2pa_010020_20261123161900.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_4pa_010390_20261123161905.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_9pa_010891_20261123161910.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_11pa_010969_20261123161913.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_12pa_010342_20261123161915.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_15pa_010743_20261123161921.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010435_20261123161931.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_16pa_010625_20261123161927.jpeg"
       ],
       "tags": [
         "חדש מקבלן",
-        "חניה"
+        "חניה",
+        "ממ\"ד"
       ],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/rk5efjcd",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "topy4xni",
-      "token": "topy4xni",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 100,
-      "floor": 13,
-      "city": "תל אביב יפו",
-      "neighborhood": "עזרא, הארגזים",
-      "street": "פרופסור ישעיהו ליבוביץ",
-      "address": "פרופסור ישעיהו ליבוביץ 24, עזרא, הארגזים, תל אביב יפו",
-      "lat": 32.043086,
-      "lon": 34.79721,
-      "image": "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_5pa_010188_20261202191219.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_5pa_010188_20261202191219.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_1pa_010916_20261202191204.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_2pa_010311_20261202191210.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_3pa_010964_20261202191213.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_4pa_010686_20261202191216.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_6pa_010282_20261202191222.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_7pa_010984_20261202191228.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_8pa_010370_20261202191233.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_9pa_010955_20261202191239.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_10pa_010459_20261202191247.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_11pa_010059_20261202191255.jpeg",
-        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_12pa_010081_20261202191258.jpeg"
-      ],
-      "tags": [],
       "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/topy4xni",
+      "url": "https://www.yad2.co.il/realestate/item/h3ci8gh0",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "eurmox5r",
-      "token": "eurmox5r",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 104,
-      "floor": 1,
-      "city": "רמת גן",
-      "neighborhood": "מרום נווה, רמת יצחק",
-      "street": "מיכאל",
-      "address": "מיכאל 23, מרום נווה, רמת יצחק, רמת גן",
-      "lat": 32.070717,
-      "lon": 34.827682,
-      "image": "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010516_20261118124243.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010516_20261118124243.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_2pa_010843_20261118124248.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_3pa_010745_20261118124254.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010558_20261118124258.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_5pa_010923_20261118124303.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_6pa_010551_20261118124314.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_7pa_010676_20261118124318.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_8pa_010616_20261118124324.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/eurmox5r",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "iqwet5hh",
-      "token": "iqwet5hh",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 112,
-      "floor": 8,
-      "city": "בת ים",
-      "neighborhood": "דרום חדש, פארק הים",
-      "street": "אהוד מנור",
-      "address": "אהוד מנור 34, דרום חדש, פארק הים, בת ים",
-      "lat": 32.002174,
-      "lon": 34.743898,
-      "image": "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010522_20261118231352.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010522_20261118231352.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_2pa_010812_20261118231353.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_3pa_010139_20261118231356.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010998_20261118231400.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_5pa_010485_20261118231403.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_6pa_010745_20261118231406.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/iqwet5hh",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "vzcf5u3q",
@@ -1344,7 +1101,158 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/vzcf5u3q",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "lxwuyy1r",
+      "token": "lxwuyy1r",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 119,
+      "floor": 10,
+      "city": "בת ים",
+      "neighborhood": "רמת יוסף",
+      "street": "יוספטל",
+      "address": "יוספטל 101, רמת יוסף, בת ים",
+      "lat": 32.016025,
+      "lon": 34.755936,
+      "image": "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010897_20261122142506.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010897_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010503_20261122142504.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010225_20261122142505.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010047_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010890_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010376_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010889_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010673_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010985_20261122142506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010396_20261122142507.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/lxwuyy1r",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "gcfplflo",
+      "token": "gcfplflo",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 118,
+      "floor": 1,
+      "city": "בת ים",
+      "neighborhood": "דרום חדש, פארק הים",
+      "street": "דרך מנחם בגין",
+      "address": "דרך מנחם בגין 1, דרום חדש, פארק הים, בת ים",
+      "lat": 32.000788,
+      "lon": 34.745536,
+      "image": "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010062_20261129000827.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010062_20261129000827.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_8pa_010050_20261129001048.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010474_20261129000808.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010376_20261129000902.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010732_20261129000913.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010656_20261129000922.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010314_20261129000941.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010600_20261129000954.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_8pa_010541_20261129001040.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/gcfplflo",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "iza9zhjx",
+      "token": "iza9zhjx",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 113,
+      "floor": 15,
+      "city": "בת ים",
+      "neighborhood": "דרום מזרח",
+      "street": "השבטים",
+      "address": "השבטים 16, דרום מזרח, בת ים",
+      "lat": 32.003863,
+      "lon": 34.749725,
+      "image": "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010015_20261129084000.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010015_20261129084000.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010920_20261129083744.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010387_20261129083701.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010719_20261129083501.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010213_20261129084141.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010566_20261129083518.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010700_20261129083545.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010869_20261129083607.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010644_20261129083625.jpeg",
+        "https://img.yad2.co.il/Pic/202611/29/2_2/o/y2_1pa_010111_20261129083634.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/iza9zhjx",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "bzn7svp7",
+      "token": "bzn7svp7",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 120,
+      "floor": 5,
+      "city": "בת ים",
+      "neighborhood": "רמת יוסף",
+      "street": "כצנלסון",
+      "address": "כצנלסון 35, רמת יוסף, בת ים",
+      "lat": 32.021305,
+      "lon": 34.75477,
+      "image": "https://img.yad2.co.il/Pic/202611/28/2_2/o/y2_1_04461_20261128091657.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/28/2_2/o/y2_1_04461_20261128091657.jpeg",
+        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010776_20261127100747.jpeg",
+        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010713_20261127100745.jpeg",
+        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010641_20261127100745.jpeg",
+        "https://img.yad2.co.il/Pic/202611/28/2_2/o/y2_5_04561_20261128091703.jpeg",
+        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010565_20261127100747.jpeg",
+        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010347_20261127100749.jpeg",
+        "https://img.yad2.co.il/Pic/202611/27/2_2/o/y2_1pa_010813_20261127100748.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/bzn7svp7",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "rk5efjcd",
+      "token": "rk5efjcd",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 109,
+      "floor": 22,
+      "city": "בת ים",
+      "neighborhood": "רמת יוסף",
+      "street": "יוספטל",
+      "address": "יוספטל 103, רמת יוסף, בת ים",
+      "lat": 32.016163,
+      "lon": 34.756682,
+      "image": "https://img.yad2.co.il/Pic/202611/19/2_2/o/y2_1pa_010517_20261119163357.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/19/2_2/o/y2_1pa_010517_20261119163357.jpeg"
+      ],
+      "tags": [
+        "חדש מקבלן",
+        "חניה"
+      ],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/rk5efjcd",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "lpm9stmi",
@@ -1378,7 +1286,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/lpm9stmi",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ysy62d2b",
@@ -1408,7 +1316,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/ysy62d2b",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "scujxrg7",
@@ -1438,7 +1346,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/scujxrg7",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "v72nzxr8",
@@ -1465,7 +1373,99 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/v72nzxr8",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "topy4xni",
+      "token": "topy4xni",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 100,
+      "floor": 13,
+      "city": "תל אביב יפו",
+      "neighborhood": "עזרא, הארגזים",
+      "street": "פרופסור ישעיהו ליבוביץ",
+      "address": "פרופסור ישעיהו ליבוביץ 24, עזרא, הארגזים, תל אביב יפו",
+      "lat": 32.043086,
+      "lon": 34.79721,
+      "image": "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_5pa_010188_20261202191219.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_5pa_010188_20261202191219.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_1pa_010916_20261202191204.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_2pa_010311_20261202191210.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_3pa_010964_20261202191213.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_4pa_010686_20261202191216.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_6pa_010282_20261202191222.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_7pa_010984_20261202191228.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_8pa_010370_20261202191233.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_9pa_010955_20261202191239.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_10pa_010459_20261202191247.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_11pa_010059_20261202191255.jpeg",
+        "https://img.yad2.co.il/Pic/202612/02/2_6/o/y2_12pa_010081_20261202191258.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/topy4xni",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "eurmox5r",
+      "token": "eurmox5r",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 104,
+      "floor": 1,
+      "city": "רמת גן",
+      "neighborhood": "מרום נווה, רמת יצחק",
+      "street": "מיכאל",
+      "address": "מיכאל 23, מרום נווה, רמת יצחק, רמת גן",
+      "lat": 32.070717,
+      "lon": 34.827682,
+      "image": "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010516_20261118124243.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010516_20261118124243.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_2pa_010843_20261118124248.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_3pa_010745_20261118124254.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010558_20261118124258.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_5pa_010923_20261118124303.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_6pa_010551_20261118124314.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_7pa_010676_20261118124318.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_8pa_010616_20261118124324.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/eurmox5r",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "iqwet5hh",
+      "token": "iqwet5hh",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 112,
+      "floor": 8,
+      "city": "בת ים",
+      "neighborhood": "דרום חדש, פארק הים",
+      "street": "אהוד מנור",
+      "address": "אהוד מנור 34, דרום חדש, פארק הים, בת ים",
+      "lat": 32.002174,
+      "lon": 34.743898,
+      "image": "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010522_20261118231352.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010522_20261118231352.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_2pa_010812_20261118231353.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_3pa_010139_20261118231356.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010998_20261118231400.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_5pa_010485_20261118231403.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_6pa_010745_20261118231406.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/iqwet5hh",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "rnf7brfw",
@@ -1491,7 +1491,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/rnf7brfw",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hlc5q72y",
@@ -1520,7 +1520,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/hlc5q72y",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hvf0gi8x",
@@ -1546,7 +1546,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/hvf0gi8x",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "llfx6ad9",
@@ -1572,7 +1572,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/llfx6ad9",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7t0sh3nn",
@@ -1601,7 +1601,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/7t0sh3nn",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "my96f6g2",
@@ -1630,7 +1630,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/my96f6g2",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "r1tmm3kq",
@@ -1658,7 +1658,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/r1tmm3kq",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "uv98et3r",
@@ -1681,7 +1681,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/uv98et3r",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "kxtnmufy",
@@ -1707,7 +1707,36 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/kxtnmufy",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "hawo7yxg",
+      "token": "hawo7yxg",
+      "price": 7800,
+      "rooms": 4,
+      "sqm": 130,
+      "floor": 1,
+      "city": "בת ים",
+      "neighborhood": "דרום חדש, פארק הים",
+      "street": "יהורם גאון",
+      "address": "יהורם גאון 16, דרום חדש, פארק הים, בת ים",
+      "lat": 32.001783,
+      "lon": 34.741765,
+      "image": "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010413_20261126091553.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010413_20261126091553.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010960_20261126091600.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_3pa_010128_20261126091604.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_4pa_010013_20261126091606.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_5pa_010945_20261126091608.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_6pa_010507_20261126091610.jpeg",
+        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_7pa_010245_20261126091612.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/hawo7yxg",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "1mm8siax",
@@ -1739,7 +1768,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/1mm8siax",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "zv1dr9j4",
@@ -1771,36 +1800,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/zv1dr9j4",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "hawo7yxg",
-      "token": "hawo7yxg",
-      "price": 7800,
-      "rooms": 4,
-      "sqm": 130,
-      "floor": 1,
-      "city": "בת ים",
-      "neighborhood": "דרום חדש, פארק הים",
-      "street": "יהורם גאון",
-      "address": "יהורם גאון 16, דרום חדש, פארק הים, בת ים",
-      "lat": 32.001783,
-      "lon": 34.741765,
-      "image": "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010413_20261126091553.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010413_20261126091553.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010960_20261126091600.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_3pa_010128_20261126091604.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_4pa_010013_20261126091606.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_5pa_010945_20261126091608.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_6pa_010507_20261126091610.jpeg",
-        "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_7pa_010245_20261126091612.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/hawo7yxg",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "69qmr607",
@@ -1832,66 +1832,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/69qmr607",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "x89uxuxe",
-      "token": "x89uxuxe",
-      "price": 7900,
-      "rooms": 4,
-      "sqm": 115,
-      "floor": 9,
-      "city": "בת ים",
-      "neighborhood": "דרום חדש, פארק הים",
-      "street": "יהורם גאון",
-      "address": "יהורם גאון 16, דרום חדש, פארק הים, בת ים",
-      "lat": 32.001783,
-      "lon": 34.741765,
-      "image": "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_1pa_010603_20261124185754.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_1pa_010603_20261124185754.jpeg",
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_3pa_010853_20261124185757.jpeg",
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_4pa_010612_20261124185758.jpeg",
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_2pa_010650_20261124185756.jpeg",
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_5pa_010681_20261124185800.jpeg",
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_6pa_010597_20261124185802.jpeg",
-        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_7pa_010687_20261124185804.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/x89uxuxe",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "uo383ge5",
-      "token": "uo383ge5",
-      "price": 7900,
-      "rooms": 4,
-      "sqm": 102,
-      "floor": 4,
-      "city": "רמת גן",
-      "neighborhood": "מרום נווה, רמת יצחק",
-      "street": "תרצה",
-      "address": "תרצה, מרום נווה, רמת יצחק, רמת גן",
-      "lat": 32.0740088235294,
-      "lon": 34.8284215588235,
-      "image": "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010588_20261115164637.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010588_20261115164637.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_7pa_010017_20261115164640.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010359_20261115164637.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_4pa_010591_20261115164638.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_2pa_010106_20261115164638.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_6pa_010071_20261115164639.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_3pa_010210_20261115164638.jpeg",
-        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_5pa_010374_20261115164639.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/uo383ge5",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6fm45lfk",
@@ -1920,7 +1861,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/6fm45lfk",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ch7i0scu",
@@ -1957,7 +1898,95 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/ch7i0scu",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "4sp477yh",
+      "token": "4sp477yh",
+      "price": 7900,
+      "rooms": 4,
+      "sqm": 104,
+      "floor": 16,
+      "city": "בת ים",
+      "neighborhood": "דרום מזרח",
+      "street": "השבטים",
+      "address": "השבטים 16, דרום מזרח, בת ים",
+      "lat": 32.003863,
+      "lon": 34.749725,
+      "image": "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_1pa_010703_20261123133447.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_1pa_010703_20261123133447.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_2pa_010100_20261123133459.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_2pa_010681_20261123133500.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_3pa_010364_20261123133500.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_5pa_010108_20261123133506.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_5pa_010344_20261123133507.jpeg",
+        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_5pa_010560_20261123133507.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/4sp477yh",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "x89uxuxe",
+      "token": "x89uxuxe",
+      "price": 7900,
+      "rooms": 4,
+      "sqm": 115,
+      "floor": 9,
+      "city": "בת ים",
+      "neighborhood": "דרום חדש, פארק הים",
+      "street": "יהורם גאון",
+      "address": "יהורם גאון 16, דרום חדש, פארק הים, בת ים",
+      "lat": 32.001783,
+      "lon": 34.741765,
+      "image": "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_1pa_010603_20261124185754.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_1pa_010603_20261124185754.jpeg",
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_3pa_010853_20261124185757.jpeg",
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_4pa_010612_20261124185758.jpeg",
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_2pa_010650_20261124185756.jpeg",
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_5pa_010681_20261124185800.jpeg",
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_6pa_010597_20261124185802.jpeg",
+        "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_7pa_010687_20261124185804.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/x89uxuxe",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "uo383ge5",
+      "token": "uo383ge5",
+      "price": 7900,
+      "rooms": 4,
+      "sqm": 102,
+      "floor": 4,
+      "city": "רמת גן",
+      "neighborhood": "מרום נווה, רמת יצחק",
+      "street": "תרצה",
+      "address": "תרצה, מרום נווה, רמת יצחק, רמת גן",
+      "lat": 32.0740088235294,
+      "lon": 34.8284215588235,
+      "image": "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010588_20261115164637.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010588_20261115164637.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_7pa_010017_20261115164640.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_1pa_010359_20261115164637.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_4pa_010591_20261115164638.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_2pa_010106_20261115164638.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_6pa_010071_20261115164639.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_3pa_010210_20261115164638.jpeg",
+        "https://img.yad2.co.il/Pic/202611/15/2_6/o/y2_5pa_010374_20261115164639.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/uo383ge5",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "i8259t8l",
@@ -1987,36 +2016,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/i8259t8l",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "4sp477yh",
-      "token": "4sp477yh",
-      "price": 7900,
-      "rooms": 4,
-      "sqm": 104,
-      "floor": 16,
-      "city": "בת ים",
-      "neighborhood": "דרום מזרח",
-      "street": "השבטים",
-      "address": "השבטים 16, דרום מזרח, בת ים",
-      "lat": 32.003863,
-      "lon": 34.749725,
-      "image": "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_1pa_010703_20261123133447.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_1pa_010703_20261123133447.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_2pa_010100_20261123133459.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_2pa_010681_20261123133500.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_3pa_010364_20261123133500.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_5pa_010108_20261123133506.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_5pa_010344_20261123133507.jpeg",
-        "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_5pa_010560_20261123133507.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/4sp477yh",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "sg09d7bg",
@@ -2050,7 +2050,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/sg09d7bg",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "gyt95es5",
@@ -2086,7 +2086,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/gyt95es5",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "89jiwdi0",
@@ -2118,7 +2118,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/89jiwdi0",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "kqrwlf9k",
@@ -2149,7 +2149,7 @@
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/kqrwlf9k",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "11jepvdy",
@@ -2180,7 +2180,108 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/11jepvdy",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "ancp1wje",
+      "token": "ancp1wje",
+      "price": 8000,
+      "rooms": 4,
+      "sqm": 111,
+      "floor": 1,
+      "city": "תל אביב יפו",
+      "neighborhood": "הדר יוסף",
+      "street": "יד המעביר",
+      "address": "יד המעביר 2, הדר יוסף, תל אביב יפו",
+      "lat": 32.108452,
+      "lon": 34.824931,
+      "images": [],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/ancp1wje",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "leouw9d6",
+      "token": "leouw9d6",
+      "price": 8000,
+      "rooms": 4,
+      "sqm": 105,
+      "floor": 16,
+      "city": "בת ים",
+      "neighborhood": "דרום חדש, פארק הים",
+      "street": "אהוד מנור",
+      "address": "אהוד מנור, דרום חדש, פארק הים, בת ים",
+      "lat": 32.0034349090909,
+      "lon": 34.7414123636364,
+      "image": "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010778_20261118150457.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010778_20261118150457.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010343_20261118150500.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010558_20261118150458.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_2pa_010098_20261118150459.jpeg",
+        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010111_20261118150459.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/leouw9d6",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "wpb2n04v",
+      "token": "wpb2n04v",
+      "price": 8000,
+      "rooms": 4,
+      "sqm": 117,
+      "floor": 15,
+      "city": "חולון",
+      "neighborhood": "קרית אילון",
+      "street": "יעקב פיכמן",
+      "address": "יעקב פיכמן 7, קרית אילון, חולון",
+      "lat": 32.016513,
+      "lon": 34.775558,
+      "image": "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010279_20261110090221.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010279_20261110090221.jpeg",
+        "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010473_20261110090222.jpeg",
+        "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010087_20261110090223.jpeg",
+        "https://img.yad2.co.il/Pic/202611/16/2_2/o/y2_1pa_010513_20261116085612.jpeg",
+        "https://img.yad2.co.il/Pic/202611/16/2_2/o/y2_1pa_010750_20261116085625.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/wpb2n04v",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
+    },
+    {
+      "id": "s30c2zg8",
+      "token": "s30c2zg8",
+      "price": 8000,
+      "rooms": 4,
+      "sqm": 18,
+      "floor": 7,
+      "city": "תל אביב יפו",
+      "neighborhood": "עזרא, הארגזים",
+      "street": "פרופסור ישעיהו ליבוביץ",
+      "address": "פרופסור ישעיהו ליבוביץ, עזרא, הארגזים, תל אביב יפו",
+      "lat": 32.0436077142857,
+      "lon": 34.7974167142857,
+      "image": "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_1pa_010057_20261116161311.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_1pa_010057_20261116161311.jpeg",
+        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_3pa_010514_20261116161312.jpeg",
+        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_4pa_010608_20261116161312.jpeg",
+        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_4pa_010669_20261116161313.jpeg",
+        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_1pa_010123_20261116161310.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/s30c2zg8",
+      "firstSeen": "2026-12-04T08:29:18.875Z",
+      "isNew": false
     },
     {
       "id": "85ml5m90",
@@ -2215,27 +2316,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/85ml5m90",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "ancp1wje",
-      "token": "ancp1wje",
-      "price": 8000,
-      "rooms": 4,
-      "sqm": 111,
-      "floor": 1,
-      "city": "תל אביב יפו",
-      "neighborhood": "הדר יוסף",
-      "street": "יד המעביר",
-      "address": "יד המעביר 2, הדר יוסף, תל אביב יפו",
-      "lat": 32.108452,
-      "lon": 34.824931,
-      "images": [],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/ancp1wje",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "l3m186td",
@@ -2270,88 +2351,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/l3m186td",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "wpb2n04v",
-      "token": "wpb2n04v",
-      "price": 8000,
-      "rooms": 4,
-      "sqm": 117,
-      "floor": 15,
-      "city": "חולון",
-      "neighborhood": "קרית אילון",
-      "street": "יעקב פיכמן",
-      "address": "יעקב פיכמן 7, קרית אילון, חולון",
-      "lat": 32.016513,
-      "lon": 34.775558,
-      "image": "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010279_20261110090221.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010279_20261110090221.jpeg",
-        "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010473_20261110090222.jpeg",
-        "https://img.yad2.co.il/Pic/202611/10/2_2/o/y2_1pa_010087_20261110090223.jpeg",
-        "https://img.yad2.co.il/Pic/202611/16/2_2/o/y2_1pa_010513_20261116085612.jpeg",
-        "https://img.yad2.co.il/Pic/202611/16/2_2/o/y2_1pa_010750_20261116085625.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/wpb2n04v",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "leouw9d6",
-      "token": "leouw9d6",
-      "price": 8000,
-      "rooms": 4,
-      "sqm": 105,
-      "floor": 16,
-      "city": "בת ים",
-      "neighborhood": "דרום חדש, פארק הים",
-      "street": "אהוד מנור",
-      "address": "אהוד מנור, דרום חדש, פארק הים, בת ים",
-      "lat": 32.0034349090909,
-      "lon": 34.7414123636364,
-      "image": "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010778_20261118150457.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010778_20261118150457.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010343_20261118150500.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_1pa_010558_20261118150458.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_2pa_010098_20261118150459.jpeg",
-        "https://img.yad2.co.il/Pic/202611/18/2_6/o/y2_4pa_010111_20261118150459.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/leouw9d6",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
-    },
-    {
-      "id": "s30c2zg8",
-      "token": "s30c2zg8",
-      "price": 8000,
-      "rooms": 4,
-      "sqm": 18,
-      "floor": 7,
-      "city": "תל אביב יפו",
-      "neighborhood": "עזרא, הארגזים",
-      "street": "פרופסור ישעיהו ליבוביץ",
-      "address": "פרופסור ישעיהו ליבוביץ, עזרא, הארגזים, תל אביב יפו",
-      "lat": 32.0436077142857,
-      "lon": 34.7974167142857,
-      "image": "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_1pa_010057_20261116161311.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_1pa_010057_20261116161311.jpeg",
-        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_3pa_010514_20261116161312.jpeg",
-        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_4pa_010608_20261116161312.jpeg",
-        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_4pa_010669_20261116161313.jpeg",
-        "https://img.yad2.co.il/Pic/202611/16/2_6/o/y2_1pa_010123_20261116161310.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/s30c2zg8",
-      "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8c4j9qox",
@@ -2381,7 +2381,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/8c4j9qox",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "qcpnij93",
@@ -2411,7 +2411,7 @@
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/qcpnij93",
       "firstSeen": "2026-12-04T08:29:18.875Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fvfxwt4w",
@@ -2507,32 +2507,6 @@
       "isNew": false
     },
     {
-      "id": "i9uzox0f",
-      "token": "i9uzox0f",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 105,
-      "floor": 6,
-      "city": "בת ים",
-      "neighborhood": "רוטשילד עצמאות",
-      "street": "הרצל",
-      "address": "הרצל 35, רוטשילד עצמאות, בת ים",
-      "lat": 32.025613,
-      "lon": 34.743385,
-      "image": "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010495_20261113175550.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010495_20261113175550.jpeg",
-        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010072_20261113175550.jpeg",
-        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010172_20261113175550.jpeg",
-        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010318_20261113175551.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/i9uzox0f",
-      "firstSeen": "2026-11-14T19:16:53.302Z",
-      "isNew": false
-    },
-    {
       "id": "n6ovy5br",
       "token": "n6ovy5br",
       "price": 7500,
@@ -2561,6 +2535,32 @@
       "tags": [],
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/n6ovy5br",
+      "firstSeen": "2026-11-14T19:16:53.302Z",
+      "isNew": false
+    },
+    {
+      "id": "i9uzox0f",
+      "token": "i9uzox0f",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 105,
+      "floor": 6,
+      "city": "בת ים",
+      "neighborhood": "רוטשילד עצמאות",
+      "street": "הרצל",
+      "address": "הרצל 35, רוטשילד עצמאות, בת ים",
+      "lat": 32.025613,
+      "lon": 34.743385,
+      "image": "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010495_20261113175550.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010495_20261113175550.jpeg",
+        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010072_20261113175550.jpeg",
+        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010172_20261113175550.jpeg",
+        "https://img.yad2.co.il/Pic/202611/13/2_6/o/y2_1pa_010318_20261113175551.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/i9uzox0f",
       "firstSeen": "2026-11-14T19:16:53.302Z",
       "isNew": false
     },
@@ -2770,27 +2770,31 @@
       "isNew": false
     },
     {
-      "id": "xz4qvb25",
-      "token": "xz4qvb25",
+      "id": "4wy4ybv9",
+      "token": "4wy4ybv9",
       "price": 7500,
       "rooms": 4,
-      "sqm": 114,
-      "floor": 1,
-      "city": "תל אביב יפו",
-      "neighborhood": "כפיר, נווה כפיר",
-      "street": "",
-      "address": "כפיר, נווה כפיר, תל אביב יפו",
-      "lat": 32.047804,
-      "lon": 34.803176,
-      "image": "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010493_20261020172745.jpeg",
+      "sqm": 100,
+      "floor": 7,
+      "city": "רמת גן",
+      "neighborhood": "עליות",
+      "street": "הרא\"ה",
+      "address": "הרא\"ה 93, עליות, רמת גן",
+      "lat": 32.081798,
+      "lon": 34.825789,
+      "image": "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_5pa_010301_20261108162634.jpeg",
       "images": [
-        "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010493_20261020172745.jpeg",
-        "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010598_20261020172745.jpeg",
-        "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010977_20261020172745.jpeg"
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_5pa_010301_20261108162634.jpeg",
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_6pa_010787_20261108162641.jpeg",
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_3pa_010301_20261108162402.jpeg",
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_4pa_010486_20261108162534.jpeg",
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_1pa_010210_20261108162342.jpeg",
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_2pa_010696_20261108162354.jpeg",
+        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_7pa_010788_20261108162819.jpeg"
       ],
       "tags": [],
       "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/xz4qvb25",
+      "url": "https://www.yad2.co.il/realestate/item/4wy4ybv9",
       "firstSeen": "2026-11-08T18:28:07.174Z",
       "isNew": false
     },
@@ -2823,6 +2827,31 @@
       "tags": [],
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/psq0h5gf",
+      "firstSeen": "2026-11-08T18:28:07.174Z",
+      "isNew": false
+    },
+    {
+      "id": "xz4qvb25",
+      "token": "xz4qvb25",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 114,
+      "floor": 1,
+      "city": "תל אביב יפו",
+      "neighborhood": "כפיר, נווה כפיר",
+      "street": "",
+      "address": "כפיר, נווה כפיר, תל אביב יפו",
+      "lat": 32.047804,
+      "lon": 34.803176,
+      "image": "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010493_20261020172745.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010493_20261020172745.jpeg",
+        "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010598_20261020172745.jpeg",
+        "https://img.yad2.co.il/Pic/202610/20/2_6/o/y2_1pa_010977_20261020172745.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/xz4qvb25",
       "firstSeen": "2026-11-08T18:28:07.174Z",
       "isNew": false
     },
@@ -2860,35 +2889,6 @@
       "tags": [],
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/t4uagn9e",
-      "firstSeen": "2026-11-08T18:28:07.174Z",
-      "isNew": false
-    },
-    {
-      "id": "4wy4ybv9",
-      "token": "4wy4ybv9",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 100,
-      "floor": 7,
-      "city": "רמת גן",
-      "neighborhood": "עליות",
-      "street": "הרא\"ה",
-      "address": "הרא\"ה 93, עליות, רמת גן",
-      "lat": 32.081798,
-      "lon": 34.825789,
-      "image": "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_5pa_010301_20261108162634.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_5pa_010301_20261108162634.jpeg",
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_6pa_010787_20261108162641.jpeg",
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_3pa_010301_20261108162402.jpeg",
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_4pa_010486_20261108162534.jpeg",
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_1pa_010210_20261108162342.jpeg",
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_2pa_010696_20261108162354.jpeg",
-        "https://img.yad2.co.il/Pic/202611/08/2_6/o/y2_7pa_010788_20261108162819.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/4wy4ybv9",
       "firstSeen": "2026-11-08T18:28:07.174Z",
       "isNew": false
     },
@@ -3130,25 +3130,27 @@
       "isNew": false
     },
     {
-      "id": "0xfyzkia",
-      "token": "0xfyzkia",
+      "id": "5pad8o4s",
+      "token": "5pad8o4s",
       "price": 7000,
       "rooms": 4,
-      "sqm": 116,
-      "floor": 28,
+      "sqm": 101,
+      "floor": 5,
       "city": "בת ים",
-      "neighborhood": "רמת יוסף",
-      "street": "יוספטל",
-      "address": "יוספטל 101, רמת יוסף, בת ים",
-      "lat": 32.016025,
-      "lon": 34.755936,
-      "image": "https://img.yad2.co.il/Pic/202609/21/2_2/o/y2_1_05728_20260921223428.jpeg",
+      "neighborhood": "באבוב",
+      "street": "אנה פרנק",
+      "address": "אנה פרנק 35, באבוב, בת ים",
+      "lat": 32.007878,
+      "lon": 34.754326,
+      "image": "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_2pa_010533_20261102153050.jpeg",
       "images": [
-        "https://img.yad2.co.il/Pic/202609/21/2_2/o/y2_1_05728_20260921223428.jpeg"
+        "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_2pa_010533_20261102153050.jpeg",
+        "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_3pa_010937_20261102153109.jpeg",
+        "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_1pa_010132_20261102153042.jpeg"
       ],
       "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/0xfyzkia",
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/5pad8o4s",
       "firstSeen": "2026-11-05T16:58:48.776Z",
       "isNew": false
     },
@@ -3177,27 +3179,25 @@
       "isNew": false
     },
     {
-      "id": "5pad8o4s",
-      "token": "5pad8o4s",
+      "id": "0xfyzkia",
+      "token": "0xfyzkia",
       "price": 7000,
       "rooms": 4,
-      "sqm": 101,
-      "floor": 5,
+      "sqm": 116,
+      "floor": 28,
       "city": "בת ים",
-      "neighborhood": "באבוב",
-      "street": "אנה פרנק",
-      "address": "אנה פרנק 35, באבוב, בת ים",
-      "lat": 32.007878,
-      "lon": 34.754326,
-      "image": "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_2pa_010533_20261102153050.jpeg",
+      "neighborhood": "רמת יוסף",
+      "street": "יוספטל",
+      "address": "יוספטל 101, רמת יוסף, בת ים",
+      "lat": 32.016025,
+      "lon": 34.755936,
+      "image": "https://img.yad2.co.il/Pic/202609/21/2_2/o/y2_1_05728_20260921223428.jpeg",
       "images": [
-        "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_2pa_010533_20261102153050.jpeg",
-        "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_3pa_010937_20261102153109.jpeg",
-        "https://img.yad2.co.il/Pic/202611/02/2_6/o/y2_1pa_010132_20261102153042.jpeg"
+        "https://img.yad2.co.il/Pic/202609/21/2_2/o/y2_1_05728_20260921223428.jpeg"
       ],
       "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/5pad8o4s",
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/0xfyzkia",
       "firstSeen": "2026-11-05T16:58:48.776Z",
       "isNew": false
     },
@@ -3455,6 +3455,40 @@
       "isNew": false
     },
     {
+      "id": "55ifcqqj",
+      "token": "55ifcqqj",
+      "price": 7500,
+      "rooms": 4,
+      "sqm": 160,
+      "floor": 6,
+      "city": "בת ים",
+      "neighborhood": "לב העיר",
+      "street": "פרלשטיין",
+      "address": "פרלשטיין, לב העיר, בת ים",
+      "lat": 32.0210302857143,
+      "lon": 34.7478590285714,
+      "image": "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010068_20261021183726.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010068_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010502_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010870_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010605_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010684_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010479_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010370_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010547_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010375_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010743_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010716_20261021183726.jpeg",
+        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010631_20261021183726.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/55ifcqqj",
+      "firstSeen": "2026-11-05T16:58:48.776Z",
+      "isNew": false
+    },
+    {
       "id": "k24aoxt2",
       "token": "k24aoxt2",
       "price": 7500,
@@ -3573,40 +3607,6 @@
       "isNew": false
     },
     {
-      "id": "55ifcqqj",
-      "token": "55ifcqqj",
-      "price": 7500,
-      "rooms": 4,
-      "sqm": 160,
-      "floor": 6,
-      "city": "בת ים",
-      "neighborhood": "לב העיר",
-      "street": "פרלשטיין",
-      "address": "פרלשטיין, לב העיר, בת ים",
-      "lat": 32.0210302857143,
-      "lon": 34.7478590285714,
-      "image": "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010068_20261021183726.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010068_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010502_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010870_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010605_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010684_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010479_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010370_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010547_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010375_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010743_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010716_20261021183726.jpeg",
-        "https://img.yad2.co.il/Pic/202610/21/2_6/o/y2_1pa_010631_20261021183726.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/55ifcqqj",
-      "firstSeen": "2026-11-05T16:58:48.776Z",
-      "isNew": false
-    },
-    {
       "id": "2wps7i2u",
       "token": "2wps7i2u",
       "price": 7600,
@@ -3630,6 +3630,26 @@
       "tags": [],
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/2wps7i2u",
+      "firstSeen": "2026-11-05T16:58:48.776Z",
+      "isNew": false
+    },
+    {
+      "id": "agwpcm9j",
+      "token": "agwpcm9j",
+      "price": 7800,
+      "rooms": 4,
+      "sqm": 100,
+      "floor": 1,
+      "city": "רמת גן",
+      "neighborhood": "נגבה",
+      "street": "חד נס",
+      "address": "חד נס, נגבה, רמת גן",
+      "lat": 32.065945,
+      "lon": 34.824198,
+      "images": [],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/agwpcm9j",
       "firstSeen": "2026-11-05T16:58:48.776Z",
       "isNew": false
     },
@@ -3666,26 +3686,6 @@
       "isNew": false
     },
     {
-      "id": "agwpcm9j",
-      "token": "agwpcm9j",
-      "price": 7800,
-      "rooms": 4,
-      "sqm": 100,
-      "floor": 1,
-      "city": "רמת גן",
-      "neighborhood": "נגבה",
-      "street": "חד נס",
-      "address": "חד נס, נגבה, רמת גן",
-      "lat": 32.065945,
-      "lon": 34.824198,
-      "images": [],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/agwpcm9j",
-      "firstSeen": "2026-11-05T16:58:48.776Z",
-      "isNew": false
-    },
-    {
       "id": "77wdzgsr",
       "token": "77wdzgsr",
       "price": 8000,
@@ -3714,65 +3714,6 @@
       "tags": [],
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/77wdzgsr",
-      "firstSeen": "2026-11-05T16:58:48.776Z",
-      "isNew": false
-    },
-    {
-      "id": "jhmktiup",
-      "token": "jhmktiup",
-      "price": 8000,
-      "rooms": 4,
-      "sqm": 120,
-      "floor": 21,
-      "city": "בת ים",
-      "neighborhood": "דרום מזרח",
-      "street": "השבטים",
-      "address": "השבטים, דרום מזרח, בת ים",
-      "lat": 32.004315,
-      "lon": 34.7494133333333,
-      "image": "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_4_uRdgy60zTo_20261011.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_4_uRdgy60zTo_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_1_8UzXiOzlan_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_2_2ShH0Ymw6L_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_3_Q4QBPpTsvN_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_9_t0YaSjrmIZ_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_5_7GvGuyOUFe_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_6__bdzK_Dg87_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_7_vEY4K9jS7G_20261011.jpeg",
-        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_8_SHaBU6sOy9_20261011.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/jhmktiup",
-      "firstSeen": "2026-11-05T16:58:48.776Z",
-      "isNew": false
-    },
-    {
-      "id": "nd6k32j7",
-      "token": "nd6k32j7",
-      "price": 8000,
-      "rooms": 4,
-      "sqm": 120,
-      "floor": 29,
-      "city": "בת ים",
-      "neighborhood": "רמת הנשיא",
-      "street": "יוספטל",
-      "address": "יוספטל 102, רמת הנשיא, בת ים",
-      "lat": 32.015493,
-      "lon": 34.758775,
-      "image": "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010327_20261028151746.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010327_20261028151746.jpeg",
-        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010820_20261028151746.jpeg",
-        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010614_20261028151746.jpeg",
-        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010301_20261028151852.jpeg",
-        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010361_20261028151945.jpeg",
-        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_6_08701_20261028154945.jpeg"
-      ],
-      "tags": [],
-      "adType": "private",
-      "url": "https://www.yad2.co.il/realestate/item/nd6k32j7",
       "firstSeen": "2026-11-05T16:58:48.776Z",
       "isNew": false
     },
@@ -3808,6 +3749,34 @@
       "isNew": false
     },
     {
+      "id": "nd6k32j7",
+      "token": "nd6k32j7",
+      "price": 8000,
+      "rooms": 4,
+      "sqm": 120,
+      "floor": 29,
+      "city": "בת ים",
+      "neighborhood": "רמת הנשיא",
+      "street": "יוספטל",
+      "address": "יוספטל 102, רמת הנשיא, בת ים",
+      "lat": 32.015493,
+      "lon": 34.758775,
+      "image": "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010327_20261028151746.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010327_20261028151746.jpeg",
+        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010820_20261028151746.jpeg",
+        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010614_20261028151746.jpeg",
+        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010301_20261028151852.jpeg",
+        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_1pa_010361_20261028151945.jpeg",
+        "https://img.yad2.co.il/Pic/202610/28/2_2/o/y2_6_08701_20261028154945.jpeg"
+      ],
+      "tags": [],
+      "adType": "private",
+      "url": "https://www.yad2.co.il/realestate/item/nd6k32j7",
+      "firstSeen": "2026-11-05T16:58:48.776Z",
+      "isNew": false
+    },
+    {
       "id": "sko6ramw",
       "token": "sko6ramw",
       "price": 8000,
@@ -3831,6 +3800,37 @@
       "tags": [],
       "adType": "commercial",
       "url": "https://www.yad2.co.il/realestate/item/sko6ramw",
+      "firstSeen": "2026-11-05T16:58:48.776Z",
+      "isNew": false
+    },
+    {
+      "id": "jhmktiup",
+      "token": "jhmktiup",
+      "price": 8000,
+      "rooms": 4,
+      "sqm": 120,
+      "floor": 21,
+      "city": "בת ים",
+      "neighborhood": "דרום מזרח",
+      "street": "השבטים",
+      "address": "השבטים, דרום מזרח, בת ים",
+      "lat": 32.004315,
+      "lon": 34.7494133333333,
+      "image": "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_4_uRdgy60zTo_20261011.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_4_uRdgy60zTo_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_1_8UzXiOzlan_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_2_2ShH0Ymw6L_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_3_Q4QBPpTsvN_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_9_t0YaSjrmIZ_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_5_7GvGuyOUFe_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_6__bdzK_Dg87_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_7_vEY4K9jS7G_20261011.jpeg",
+        "https://img.yad2.co.il/Pic/202610/11/2_6/o/y2_8_SHaBU6sOy9_20261011.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/jhmktiup",
       "firstSeen": "2026-11-05T16:58:48.776Z",
       "isNew": false
     },
@@ -4336,6 +4336,36 @@
       "isNew": false
     },
     {
+      "id": "wxzez7u4",
+      "token": "wxzez7u4",
+      "price": 7100,
+      "rooms": 4,
+      "sqm": 92,
+      "floor": 3,
+      "city": "בת ים",
+      "neighborhood": "רמת יוסף",
+      "street": "כצנלסון",
+      "address": "כצנלסון 39, רמת יוסף, בת ים",
+      "lat": 32.02058,
+      "lon": 34.754888,
+      "image": "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010227_20260901120946.jpeg",
+      "images": [
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010227_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010724_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010334_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010164_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010246_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010991_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010968_20260901120946.jpeg",
+        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010130_20260901120946.jpeg"
+      ],
+      "tags": [],
+      "adType": "commercial",
+      "url": "https://www.yad2.co.il/realestate/item/wxzez7u4",
+      "firstSeen": "2026-09-02T17:19:47.742Z",
+      "isNew": false
+    },
+    {
       "id": "5ucyoo6u",
       "token": "5ucyoo6u",
       "price": 7100,
@@ -4364,36 +4394,6 @@
       "tags": [],
       "adType": "private",
       "url": "https://www.yad2.co.il/realestate/item/5ucyoo6u",
-      "firstSeen": "2026-09-02T17:19:47.742Z",
-      "isNew": false
-    },
-    {
-      "id": "wxzez7u4",
-      "token": "wxzez7u4",
-      "price": 7100,
-      "rooms": 4,
-      "sqm": 92,
-      "floor": 3,
-      "city": "בת ים",
-      "neighborhood": "רמת יוסף",
-      "street": "כצנלסון",
-      "address": "כצנלסון 39, רמת יוסף, בת ים",
-      "lat": 32.02058,
-      "lon": 34.754888,
-      "image": "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010227_20260901120946.jpeg",
-      "images": [
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010227_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010724_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010334_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010164_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010246_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010991_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010968_20260901120946.jpeg",
-        "https://img.yad2.co.il/Pic/202609/01/2_6/o/y2_1pa_010130_20260901120946.jpeg"
-      ],
-      "tags": [],
-      "adType": "commercial",
-      "url": "https://www.yad2.co.il/realestate/item/wxzez7u4",
       "firstSeen": "2026-09-02T17:19:47.742Z",
       "isNew": false
     },
